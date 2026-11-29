@@ -19,8 +19,22 @@
 <link rel="icon" href="/assets/icon.png">
 <link rel="apple-touch-icon" href="/assets/icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="/assets/site.css?v=20261025a">
+<link rel="stylesheet" href="/assets/site.css?v=20261129a">
 <!-- 구조화 데이터(SEO·AEO, 2026-10-19 PO). 앱 이름은 스토어 이름과 같게(listing 1절). 자주 묻는 질문(FAQPage)은 tool/build_legal_site.py가 아래 <details>에서 만들어 게시본에만 넣는다 -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Evn AI brand film",
+ "description": "A 45-second film about eating what you love and seeing how each meal lands, with a photo.",
+ "thumbnailUrl": "https://evnai.app/assets/film_poster.jpg",
+ "uploadDate": "2026-11-29T00:00:00+09:00",
+ "duration": "PT46S",
+ "contentUrl": "https://evnai.app/assets/film_720.mp4",
+ "embedUrl": "https://www.youtube.com/embed/bVpUnypA6s0",
+ "inLanguage": "en"
+}
+</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -202,6 +216,13 @@
 
   <!-- 2 사실 띠 -->
   <div class="wrap"><p class="facts"><span><b>1,900+</b> foods on the list</span><span>Nutrition facts from the <b>USDA</b> &amp; Korea's <b>MFDS</b></span><span>Glycemic index from <b>trusted, published research</b></span></p></div>
+
+  <!-- 2-0 브랜드 영상(2026-11-29 PO, landing_page.md 8절): 자동 재생 없음, 누르면 소리와 함께 재생. 큰 파일이라 preload="none". 첫째 source는 1080p AV1, 못 트는 브라우저는 720p H.264. 유튜브 https://youtu.be/bVpUnypA6s0 -->
+  <section class="wrap center">
+    <span class="kicker">the 45-second film</span>
+    <h2>Eat what you love. See how it lands.</h2>
+    <div class="film"><video controls playsinline preload="none" width="1920" height="1080" poster="/assets/film_poster.jpg" aria-label="Evn AI brand film, 45 seconds, with sound"><source src="/assets/film_1080_av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'><source src="/assets/film_720.mp4" type="video/mp4"></video></div>
+  </section>
 
   <!-- 2-1 캐릭터(PO 10/18 "리뷰처럼 보이되 리뷰가 아니게"): AI 가상 인물은 후기·추천·자격을 말하지 않는다(CAST.md 2절, FTC 16 CFR 465, 한국 추천·보증 심사지침의 가상인물 표시). 별점·따옴표·핸들·날짜 없음, 라벨은 본문 크기, 혈당 부하는 앱 계산값 -->
   <section class="wrap cast">
