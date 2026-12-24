@@ -1,0 +1,18 @@
+# Evn AI
+
+> Evn AI is an iOS and Android app. Take a photo of a meal and it shows the meal's glucose load (GL) and calories. Made by TIVIA Inc. (주식회사 티비야). The numbers are estimates per serving, not medical advice.
+
+## App
+- [Evn AI (English)](https://evnai.app/): what the app does and common questions
+- [Evn AI (한국어)](https://evnai.app/ko/): 앱 소개와 자주 묻는 질문
+
+## 가이드 (한국어)
+- [가이드 목록](https://evnai.app/ko/guides/): 가게 메뉴와 제품 성분표를 공식 숫자로 정리한 글 모음
+
+## 음식별 숫자 (한국어)
+- [음식별 혈당 부하와 칼로리](https://evnai.app/ko/food/): 음식 한 가지씩 1인분 기준 혈당 부하와 칼로리
+
+## Policies
+- [Privacy](https://evnai.app/privacy)
+- [Terms](https://evnai.app/terms)
+- [Support](https://evnai.app/support)
