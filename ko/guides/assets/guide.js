@@ -3,7 +3,7 @@
   var d = document, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   function fmt(v, dec) { return v.toLocaleString('ko-KR', { minimumFractionDigits: 0, maximumFractionDigits: dec }); }
   function count(el) {
-    var n = parseFloat(el.dataset.n), dec = (el.dataset.n.split('.')[1] || '').length, t0 = null;
+    var n = parseFloat(el.dataset.n), dec = Math.min(1, (el.dataset.n.split('.')[1] || '').length), t0 = null;
     if (still || !isFinite(n)) return;
     function step(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 900), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(n * e, dec); if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(n, dec); }
     requestAnimationFrame(step);
