@@ -128,4 +128,7 @@ footer .src p + p { margin-top: 8px; }
   @keyframes bub { from { transform: translateY(20px); opacity: 0; } 30% { opacity: .8; } to { transform: translateY(-60px); opacity: 0; } }
   .mg-shake .br { animation: grow .9s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i) * 160ms + .5s); transform-box: fill-box; transform-origin: bottom; }
   @keyframes grow { from { transform: scaleY(0); } to { transform: none; } }
+  .mg .gb { animation: grow .9s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i) * 160ms + .5s); transform-box: fill-box; transform-origin: bottom; }
+  .mg .st { animation: steam 3s ease-in-out infinite; animation-delay: calc(var(--i) * .5s); }
+  @keyframes steam { 0%, 100% { opacity: .25; transform: translateY(4px); } 50% { opacity: .85; transform: translateY(-6px); } }
 }

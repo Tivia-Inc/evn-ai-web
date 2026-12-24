@@ -46,6 +46,10 @@ p { margin: 0; }
 .lang { display: flex; gap: 6px; }
 .lang a { font-size: 14px; font-weight: 600; color: var(--muted); text-decoration: none; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; }
 .lang a[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.top-links { display: flex; align-items: center; gap: 12px; } /* 머리의 글 링크(가이드) + 언어 고르기(2026-12-24) */
+.navlink { font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: none; padding: 10px 4px; margin-block: -6px; white-space: nowrap; } /* 누르는 높이는 넉넉히, 머리 높이는 그대로 */
+.navlink:hover { text-decoration: underline; }
+@media (max-width: 340px) { .brand { font-size: 18px; gap: 8px; } .lang a { padding: 5px 9px; } .top-links { gap: 8px; } } /* 폭 320에서 상표와 가이드 링크가 붙지 않게 */
 
 /* 버튼 줄 */
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
