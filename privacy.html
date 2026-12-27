@@ -36,7 +36,7 @@ footer a{color:var(--muted)}
 <main>
 <article lang="ko" data-l="ko">
 <h1>Evn AI 개인정보 처리방침</h1>
-<p><strong>시행일: 2026-12-18</strong> · 운영자: TIVIA Inc. · 문의: support@evnai.app</p>
+<p><strong>시행일: 2026-12-27</strong> · 운영자: TIVIA Inc. · 문의: support@evnai.app</p>
 <p>TIVIA Inc.(이하 "회사")는 Evn AI 앱(이하 "앱")을 운영하면서 「개인정보 보호법」을 지킵니다. 이 방침은 앱이 어떤 정보를 어디에 두고, 누구에게 보내며, 언제 지우는지 설명합니다.</p>
 <h2>한눈에 보기</h2>
 <ul>
@@ -117,11 +117,11 @@ footer a{color:var(--muted)}
 <td>계약 이행. PostHog·메타로 가는 구독 이벤트는 이용 통계·광고 성과 측정(3조·4조)</td>
 </tr>
 <tr>
-<td>하루 스캔 횟수(익명 ID, 현지 날짜, 횟수)</td>
+<td>하루 스캔 횟수(익명 ID, 날짜, 횟수, 분석을 요청한 횟수)</td>
 <td>Supabase(서울)</td>
 <td>없음</td>
 <td>7일 뒤 자동 삭제</td>
-<td>계약 이행(하루 30회 한도, 새 이용자에게 무료 스캔을 여러 번 드릴 때 쓴 횟수 세기, 하루 무료 스캔 세기)</td>
+<td>계약 이행(하루 30회 한도, 새 이용자에게 무료 스캔을 여러 번 드릴 때 쓴 횟수 세기, 하루 무료 스캔 세기, 지나친 요청 막기)</td>
 </tr>
 <tr>
 <td>무료 스캔을 다 쓴 기록(익명 ID, 시각)</td>
@@ -382,11 +382,12 @@ footer a{color:var(--muted)}
 <li>2026-11-18: 하루 스캔 횟수로 날마다 열리는 무료 스캔도 센다고 적었습니다</li>
 <li>2026-11-25: 회사 웹사이트의 스토어 연결 페이지가 쿠키 없이 방문 수와 스토어 버튼을 누른 수를 센다는 내용을 더했습니다(9조)</li>
 <li>2026-12-18: AI가 사진에서 알아본 음식 이름 가운데 음식 목록에서 찾지 못한 이름을, 누구의 것인지 알 수 없는 집계로 모아 음식 목록을 고치는 데 쓴다는 내용을 더했습니다(1조·5조). 수집 항목이 새로 생기는 변경이라 11조대로 2026-11-18에 미리 알리고 2026-12-18부터 적용합니다</li>
+<li>2026-12-27: 하루 스캔 횟수에 분석을 요청한 횟수를 함께 세고, 지나친 요청을 막는 데 쓴다고 적었습니다</li>
 </ul>
 </article>
 <article lang="en" data-l="en">
 <h1>Evn AI Privacy Policy</h1>
-<p><strong>Effective date: 2026-12-18</strong> · Operator: TIVIA Inc., A-428A, 47 Gangnam-daero 112-gil, Gangnam-gu, Seoul, 06121, Republic of Korea · Contact: support@evnai.app</p>
+<p><strong>Effective date: 2026-12-27</strong> · Operator: TIVIA Inc., A-428A, 47 Gangnam-daero 112-gil, Gangnam-gu, Seoul, 06121, Republic of Korea · Contact: support@evnai.app</p>
 <p>Evn AI (the "app") is made by TIVIA Inc. ("we", "us"), a company based in the Republic of Korea. This policy explains what the app handles, where that information goes, and how to delete it.</p>
 <h2>The short version</h2>
 <ul>
@@ -468,11 +469,11 @@ footer a{color:var(--muted)}
 <td>To provide and verify your subscription; the subscription events sent to PostHog and Meta are for analytics and ad measurement (sections 3 and 4)</td>
 </tr>
 <tr>
-<td>Daily scan count (anonymous ID, local date, count)</td>
+<td>Daily scan count (anonymous ID, date, count, number of analysis requests)</td>
 <td>Supabase (Seoul)</td>
 <td>Not sent</td>
 <td>Deleted automatically after 7 days</td>
-<td>To apply the 30-scans-a-day limit, to count how many free scans new users have used when they get more than one, and to count each day's free scan</td>
+<td>To apply the 30-scans-a-day limit, to count how many free scans new users have used when they get more than one, to count each day's free scan, and to stop excessive requests</td>
 </tr>
 <tr>
 <td>Record that the free scans were used up (anonymous ID, time)</td>
@@ -711,6 +712,7 @@ footer a{color:var(--muted)}
 <li>2026-11-18: Explained that the daily scan count is also used to count a free scan that opens each day</li>
 <li>2026-11-25: Added that the store link pages on our website count visits and taps on the store buttons, without cookies (section 1)</li>
 <li>2026-12-18: Added that food names the AI reads from photos but can't find in our food list are kept in an anonymous tally to improve the list (sections 1 and 5). Because this adds a new kind of data, we announced it here on 2026-11-18, 30 days before it took effect</li>
+<li>2026-12-27: Explained that the daily scan count also includes how many times analysis was requested, and that we use it to stop excessive requests</li>
 </ul>
 </article>
 </main>
