@@ -4,9 +4,16 @@
 .gd h1 { font-size: clamp(30px, 5vw, 46px); }
 .gd h2 { font-size: clamp(23px, 3.2vw, 32px); scroll-margin-top: 20px; }
 .gd h3 { font-size: 18px; }
+.gd h3.sub { margin: 26px 0 12px; font-size: 17px; color: var(--ink); }
+.gd h3.sub:first-of-type { margin-top: 18px; }
 .gd header.top { flex-wrap: wrap; row-gap: 6px; }
 .gnav { display: flex; gap: 6px; margin-left: auto; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
 .gnav::-webkit-scrollbar { display: none; }
+.top .get { flex: none; margin-left: auto; order: 2; font-size: 14px; font-weight: 800; color: var(--bg); background: var(--ink); text-decoration: none; padding: 8px 14px; min-height: 36px; border-radius: 999px; display: inline-flex; align-items: center; }
+.gd header.top .gnav { order: 3; flex-basis: 100%; margin-left: 0; }
+.toolcta { margin-top: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 18px 20px; display: grid; gap: 12px; }
+.toolcta p { margin: 0; font-size: 16px; font-weight: 700; }
+.toolcta .cta { margin: 0; }
 .gnav a { flex: none; font-size: 14px; font-weight: 700; color: var(--ink); text-decoration: none; padding: 8px 12px; min-height: 36px; border-radius: 999px; background: var(--cream); }
 .more { margin: 14px 0 0; font-size: 15px; font-weight: 700; } .more a { color: var(--accent); text-decoration: none; }
 .notice { margin-top: 18px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 16px; font-size: 14px; color: var(--muted); }
@@ -88,6 +95,14 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); max-width: 
 .pick li > span small { display: block; font-size: 12.5px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
 .pick button { font: inherit; width: 44px; height: 44px; flex: none; border-radius: 12px; border: 1px solid var(--line); background: var(--cream); color: var(--ink); font-size: 20px; font-weight: 800; cursor: pointer; }
 .pick output { width: 22px; text-align: center; font-weight: 800; font-variant-numeric: tabular-nums; }
+.calc .fchips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.calc .fchips::-webkit-scrollbar { display: none; }
+.calc .fchips button { flex: none; font: inherit; font-size: 14px; font-weight: 700; padding: 8px 14px; min-height: 40px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+.calc .fchips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.calc .pickbox { max-height: 430px; overflow-y: auto; border-radius: 18px; padding: 2px; }
+.pick li[hidden] { display: none; }
+.pick li.on { box-shadow: inset 0 0 0 2px var(--accent); }
+.calc .lnk { font: inherit; font-size: 13px; font-weight: 700; color: var(--accent); background: none; border: 0; padding: 6px 4px; text-decoration: underline; cursor: pointer; }
 .calc .stick { position: sticky; bottom: 10px; z-index: 2; box-shadow: 0 6px 24px rgba(60, 40, 20, .16); }
 .calc .bar { height: 12px; border-radius: 999px; background: var(--card); overflow: hidden; }
 .calc .bar i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 999px; transition: width .2s; }
@@ -114,6 +129,8 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); max-width: 
 .by { margin-top: 26px; font-size: 14px; color: var(--muted); }
 footer .src p + p { margin-top: 8px; }
 @media (min-width: 860px) {
+  .gd header.top .gnav { order: 2; flex-basis: auto; margin-left: auto; }
+  .top .get { order: 3; margin-left: 8px; }
   .gh { grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); gap: 40px; }
   .app { grid-template-columns: minmax(0, 1fr) 260px; padding: 40px 48px; }
   .rel, .hubg { grid-template-columns: repeat(2, minmax(0, 1fr)); }
