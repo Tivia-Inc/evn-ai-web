@@ -79,6 +79,7 @@ figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); max-width: 
 .combo ul { list-style: none; padding: 0; margin: 12px 0 0; }
 .combo ul li { all: unset; display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 15px; font-variant-numeric: tabular-nums; }
 .combo .sum { display: flex; justify-content: space-between; align-items: baseline; margin-top: 10px; color: var(--ink); font-weight: 700; }
+.combo-note { margin-top: 10px; font-size: 13px; color: var(--muted); max-width: 46em; }
 .combo .sum b { font-size: 30px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .combo .sum small { font-size: 14px; color: var(--muted); margin-left: 3px; }
 .calc { margin-top: 22px; background: var(--cream); border-radius: 28px; padding: 22px 20px; display: grid; gap: 14px; }
