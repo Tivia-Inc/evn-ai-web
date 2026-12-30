@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>비만도 계산기: 키·몸무게로 바로 보는 BMI와 2022 기준표 | Evn AI</title>
+<meta name="description" content="키와 몸무게를 넣으면 BMI(체질량지수)와 구간이 바로 나와요. BMI는 몸무게(kg)를 키(m)로 두 번 나눈 값이에요. 키 160cm, 몸무게 58kg은 22.66이에요. 2022 진료지침 기준표와 키별 표도 함께 실었어요.">
+<link rel="canonical" href="https://evnai.app/ko/guides/bmi-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="Evn AI">
+<meta property="og:url" content="https://evnai.app/ko/guides/bmi-calculator/">
+<meta property="og:title" content="비만도 계산기: 키·몸무게로 바로 보는 BMI와 2022 기준표 | Evn AI">
+<meta property="og:description" content="키와 몸무게를 넣으면 BMI(체질량지수)와 구간이 바로 나와요. BMI는 몸무게(kg)를 키(m)로 두 번 나눈 값이에요. 키 160cm, 몸무게 58kg은 22.66이에요. 2022 진료지침 기준표와 키별 표도 함께 실었어요.">
+<meta property="og:image" content="https://evnai.app/ko/guides/assets/bmi_calculator.jpg">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="article:modified_time" content="2026-12-31">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6818814742">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/guide.css">
+<script>document.documentElement.className += " js";</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Evn AI",
+     "item": "https://evnai.app/ko/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "가이드",
+     "item": "https://evnai.app/ko/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "비만도 계산기, 키와 몸무게로 보는 BMI와 기준표",
+     "item": "https://evnai.app/ko/guides/bmi-calculator/"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "비만도 계산기, 키와 몸무게로 보는 BMI와 기준표",
+   "description": "키와 몸무게를 넣으면 BMI(체질량지수)와 구간이 바로 나와요. BMI는 몸무게(kg)를 키(m)로 두 번 나눈 값이에요. 키 160cm, 몸무게 58kg은 22.66이에요. 2022 진료지침 기준표와 키별 표도 함께 실었어요.",
+   "inLanguage": "ko",
+   "mainEntityOfPage": "https://evnai.app/ko/guides/bmi-calculator/",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "image": "https://evnai.app/ko/guides/assets/bmi_calculator.jpg",
+   "author": {
+    "@type": "Organization",
+    "name": "Evn AI",
+    "url": "https://evnai.app/ko/",
+    "logo": "https://evnai.app/icon.png"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Evn AI",
+    "url": "https://evnai.app/ko/",
+    "logo": "https://evnai.app/icon.png"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "비만도는 어떻게 계산해요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "몸무게(kg)를 키(m)로 두 번 나누면 돼요. 키 160cm, 몸무게 58kg이면 58 ÷ 1.6 ÷ 1.6 = 22.66이에요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "BMI 정상 범위는 얼마예요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "대한비만학회 2022 진료지침은 18.5 이상 23 미만을 정상으로 적어요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "BMI 23이면 비만이에요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "비만은 25 이상이에요. 23 이상 25 미만은 비만전단계라고 불러요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "여자와 남자의 BMI 기준이 달라요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "성인은 같은 공식과 같은 구간을 써요. 다른 것은 허리둘레예요. 복부비만 기준이 남성 90cm 이상, 여성 85cm 이상이에요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "키 160cm에서 BMI 정상은 몇 kg이에요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "계산하면 47.4kg 이상 58.9kg 미만이에요. 정해진 목표가 아니라 구간의 시작과 끝을 계산한 값이에요."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "계산기마다 비만도 이름이 왜 달라요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "BMI 숫자는 같고 붙이는 이름이 달라요. 우리나라는 25 이상, WHO는 30 이상을 비만이라고 불러요."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="gd">
+<div class="wrap">
+<header class="top"><a class="brand" href="https://evnai.app/ko/"><img src="../assets/icon.png" alt="" width="36" height="36">Evn AI</a><nav class="gnav" aria-label="가이드 둘러보기"><a href="../tools/">계산기</a><a href="../shot/">주사와 식사</a><a href="../protein/">단백질</a><a href="../menu/">가게 메뉴</a><a href="../shop/">장보기</a><a href="../../food/">음식 숫자</a></nav><a class="get" href="#app">앱 받기</a></header>
+<p class="crumb"><a href="https://evnai.app/ko/">Evn AI</a> › <a href="../">가이드</a> › 비만도 계산기</p>
+<main><article><div class="gh"><div><span class="kicker">계산기 · 비만도</span><h1>비만도 계산기, 키와 몸무게로 보는 BMI와 기준표</h1><div class="ans"><span class="k">한 줄 답</span><p>BMI(체질량지수)는 몸무게(kg)를 키(m)로 두 번 나눈 값이에요. 키 160cm, 몸무게 58kg이면 58 ÷ 1.6 ÷ 1.6 = 22.66이에요. 대한비만학회 2022 진료지침은 18.5 이상 23 미만을 정상, 23 이상 25 미만을 비만전단계, 25 이상을 비만으로 나눠요. 아래 계산기에 키와 몸무게를 넣으면 숫자와 구간이 바로 나와요.</p></div><p class="meta"><span>확인한 날 <time datetime="2026-12-29">2026. 12. 29</time></span><span>대한비만학회 비만 진료지침 2022(약학정보원 글의 표), 질병관리청 국가건강정보포털, WHO</span></p><nav class="toc" aria-label="이 글에서"><span>이 글에서</span><a href="#calc">계산기</a><a href="#std">비만도 기준표</a><a href="#kg">키별 표</a><a href="#who">나라마다 다른 이름</a><a href="#limit">BMI로 알 수 없는 것</a></nav></div><svg class="mg mg-plate" viewBox="0 0 320 260" role="img" aria-label="음식이 담긴 접시와 숫자를 견주는 막대 그림">
+<ellipse cx="104" cy="238" rx="84" ry="9" fill="#ecdcc4"/>
+<g class="ly" style="--i:0"><ellipse cx="104" cy="170" rx="88" ry="50" fill="#fffdf8" stroke="#96561a" stroke-width="5"/><ellipse cx="104" cy="168" rx="62" ry="33" fill="none" stroke="#ecdcc4" stroke-width="4"/></g>
+<g class="ly" style="--i:1"><path d="M62 172c0-20 18-32 40-32s40 12 40 32z" fill="#fff8ee" stroke="#96561a" stroke-width="4" stroke-linejoin="round"/></g>
+<g class="ly" style="--i:2"><circle cx="134" cy="182" r="14" fill="#7fb069" stroke="#4f7f3f" stroke-width="3"/><circle cx="76" cy="186" r="11" fill="#e0533d" stroke="#a83322" stroke-width="3"/></g>
+<g class="ly" style="--i:3"><ellipse cx="108" cy="160" rx="16" ry="10" fill="#f6c445" stroke="#c98a12" stroke-width="3"/></g>
+<g class="bars"><rect x="196" y="228" width="104" height="4" rx="2" fill="#ecdcc4"/><rect class="gb" style="--i:0" x="200" y="96" width="26" height="132" rx="8" fill="#dc6803"/><rect class="gb" style="--i:1" x="236" y="150" width="26" height="78" rx="8" fill="#96561a"/><rect class="gb" style="--i:2" x="272" y="192" width="26" height="36" rx="8" fill="#0e9384"/></g>
+</svg></div><figure class="photo reveal"><img src="../assets/bmi_calculator.jpg" alt="창가 나무 책상 위에 놓인 빈 공책과 연필, 차 한 잔" width="1200" height="806" loading="lazy"></figure><ul class="tiles reveal"><li style="--i:0"><b><span class="cnt" data-n="18.5">18.5</span><small></small></b><span>정상이 시작되는 BMI</span></li><li style="--i:1"><b><span class="cnt" data-n="23">23</span><small></small></b><span>비만전단계가 시작되는 BMI</span></li><li style="--i:2"><b><span class="cnt" data-n="25">25</span><small></small></b><span>비만으로 나누는 BMI</span></li></ul><section id="calc"><h2>비만도 계산기</h2><p class=lead>키와 몸무게 두 가지만 넣으면 돼요.</p><div class="calc" id="bmicalc" data-keys='[]'><label>키(cm)<input name="h" type="number" inputmode="decimal" min="100" max="250" step="0.1" value="160"></label><label>몸무게(kg)<input name="w" type="number" inputmode="decimal" min="10" max="300" step="0.1" value="58"></label><div class="out" aria-live="polite"><div><span>BMI(체질량지수)</span><b><span data-bmi>22.66</span></b></div><div><span>2022 진료지침 구간</span><b><span data-name>정상</span></b></div></div><p class="fine" data-formula>58 ÷ 1.6 ÷ 1.6 = 22.66</p><p class="fine">처음 들어 있는 숫자는 예시예요. 넣은 숫자는 이 화면에서만 계산하고 어디에도 보내거나 저장하지 않아요. 19세 이상 성인의 기준이에요.</p></div><script>
+(function () {
+  var c = document.getElementById('bmicalc'); if (!c) return;
+  var B = [[0, "저체중"], [18.5, "정상"], [23, "비만전단계"], [25, "1단계 비만"], [30, "2단계 비만"], [35, "3단계 비만"]], o = c.querySelector('[data-bmi]'), n = c.querySelector('[data-name]'), f = c.querySelector('[data-formula]');
+  function v(k) { return parseFloat(c.querySelector('[name=' + k + ']').value); }
+  function run() {
+    var h = v('h'), w = v('w');
+    if (!(h >= 100 && w > 0)) { o.textContent = '–'; n.textContent = '–'; f.textContent = ''; return; }
+    var r = w * 10000 / (h * h), t = B[0][1];
+    B.forEach(function (b) { if (r >= b[0]) t = b[1]; });
+    o.textContent = r.toFixed(2); n.textContent = t;
+    f.textContent = w + ' ÷ ' + (h / 100) + ' ÷ ' + (h / 100) + ' = ' + r.toFixed(2);
+  }
+  c.querySelectorAll('input').forEach(function (e) { e.addEventListener('input', run); });
+  run();
+})();
+</script><div class="toolcta"><p>먹는 쪽의 숫자는 사진 한 장으로. 앱에서 음식을 찍으면 칼로리와 혈당 부하가 바로 나와요.</p><div class="cta"><a class="appstore" href="https://apps.apple.com/kr/app/apple-store/id6818814742?pt=127993018&amp;ct=web_ko_tool_mid&amp;mt=8"><img src="../assets/appstore_ko.svg" alt="App Store에서 다운로드" width="163" height="54"></a><a class="googleplay" href="https://play.google.com/store/apps/details?id=com.evnai.app&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dweb_ko_tool_mid%26utm_content%3Dbmi_calculator"><img src="../assets/googleplay_ko.png" alt="Google Play에서 받기" width="182" height="54"></a></div></div><p class="bd">휴대폰 계산기로도 할 수 있어요. 몸무게를 키(m)로 나누고, 나온 값을 키(m)로 한 번 더 나누면 돼요.</p><p class="bd">나이와 성별은 계산에 들어가지 않아요. 성인이라면 여성과 남성 모두 같은 공식과 같은 구간을 써요.</p></section><section id="std"><h2>비만도 기준표(대한비만학회 2022 진료지침)</h2><p class=lead>정상은 18.5 이상 23 미만, 비만은 25 이상이에요.</p><div class="tblbox" id="std"><div class="scroll"><table class="tbl"><caption>BMI의 단위는 kg/m²예요. 맨 오른쪽 칸은 구간이 시작되는 몸무게를 0.1kg 단위로 계산한 값이에요.</caption><thead><tr><th scope="col"><button type="button" data-c="0" data-k="txt">구간</button></th><th scope="col"><button type="button" data-c="1" data-k="txt">BMI</button></th><th scope="col"><button type="button" data-c="2" data-k="txt">키 160cm라면</button></th></tr></thead><tbody><tr data-g=""><th scope="row">저체중</th><td>18.5 미만</td><td>47.4kg 미만</td></tr><tr data-g=""><th scope="row">정상</th><td>18.5 이상 23 미만</td><td>47.4kg부터</td></tr><tr data-g=""><th scope="row">비만전단계</th><td>23 이상 25 미만</td><td>58.9kg부터</td></tr><tr data-g=""><th scope="row">1단계 비만</th><td>25 이상 30 미만</td><td>64kg부터</td></tr><tr data-g=""><th scope="row">2단계 비만</th><td>30 이상 35 미만</td><td>76.8kg부터</td></tr><tr data-g=""><th scope="row">3단계 비만</th><td>35 이상</td><td>89.6kg부터</td></tr></tbody></table></div></div><p class="bd">질병관리청 국가건강정보포털도 성인은 BMI 25 이상을 비만으로 정의하고, 25부터 1단계, 30부터 2단계, 35부터 3단계로 나눠요.</p><p class="bd">비만전단계는 23 이상 25 미만이에요. 예전 자료나 다른 계산기에서는 같은 칸을 과체중이라고 적기도 해요.</p></section><section id="kg"><h2>키별로 구간이 바뀌는 몸무게</h2><p class=lead>키 150~185cm를 5cm 간격으로 계산했어요.</p><div class="tblbox" id="kg"><div class="scroll"><table class="tbl"><caption>단위는 kg이에요. 그 BMI가 시작되는 몸무게를 0.1kg 단위로 계산했어요.</caption><thead><tr><th scope="col"><button type="button" data-c="0" data-k="txt">키</button></th><th scope="col" class=n><button type="button" data-c="1" data-k="num">BMI 18.5</button></th><th scope="col" class=n><button type="button" data-c="2" data-k="num">BMI 23</button></th><th scope="col" class=n><button type="button" data-c="3" data-k="num">BMI 25</button></th><th scope="col" class=n><button type="button" data-c="4" data-k="num">BMI 30</button></th></tr></thead><tbody><tr data-g=""><th scope="row">150cm</th><td class="n" data-v="41.7">41.7</td><td class="n" data-v="51.8">51.8</td><td class="n" data-v="56.3">56.3</td><td class="n" data-v="67.5">67.5</td></tr><tr data-g=""><th scope="row">155cm</th><td class="n" data-v="44.5">44.5</td><td class="n" data-v="55.3">55.3</td><td class="n" data-v="60.1">60.1</td><td class="n" data-v="72.1">72.1</td></tr><tr data-g=""><th scope="row">160cm</th><td class="n" data-v="47.4">47.4</td><td class="n" data-v="58.9">58.9</td><td class="n" data-v="64.0">64</td><td class="n" data-v="76.8">76.8</td></tr><tr data-g=""><th scope="row">165cm</th><td class="n" data-v="50.4">50.4</td><td class="n" data-v="62.7">62.7</td><td class="n" data-v="68.1">68.1</td><td class="n" data-v="81.7">81.7</td></tr><tr data-g=""><th scope="row">170cm</th><td class="n" data-v="53.5">53.5</td><td class="n" data-v="66.5">66.5</td><td class="n" data-v="72.3">72.3</td><td class="n" data-v="86.7">86.7</td></tr><tr data-g=""><th scope="row">175cm</th><td class="n" data-v="56.7">56.7</td><td class="n" data-v="70.5">70.5</td><td class="n" data-v="76.6">76.6</td><td class="n" data-v="91.9">91.9</td></tr><tr data-g=""><th scope="row">180cm</th><td class="n" data-v="60.0">60</td><td class="n" data-v="74.6">74.6</td><td class="n" data-v="81.0">81</td><td class="n" data-v="97.2">97.2</td></tr><tr data-g=""><th scope="row">185cm</th><td class="n" data-v="63.4">63.4</td><td class="n" data-v="78.8">78.8</td><td class="n" data-v="85.6">85.6</td><td class="n" data-v="102.7">102.7</td></tr></tbody></table></div></div><p class="bd">키 160cm를 보면 47.4kg부터 정상, 58.9kg부터 비만전단계, 64kg부터 1단계 비만이에요.</p><p class="bd">구간이 시작되는 자리를 보여 주는 표예요. 얼마가 되어야 한다는 목표를 적은 표가 아니에요.</p></section><section id="who"><h2>같은 BMI인데 비만도 이름이 다른 이유</h2><p class=lead>우리나라는 25부터, WHO는 30부터 비만이라고 불러요.</p><div class="tblbox" id="who"><div class="scroll"><table class="tbl"><caption>WHO는 성인의 BMI 25 이상을 과체중, 30 이상을 비만으로 정의해요.</caption><thead><tr><th scope="col"><button type="button" data-c="0" data-k="txt">BMI</button></th><th scope="col"><button type="button" data-c="1" data-k="txt">대한비만학회 2022</button></th><th scope="col"><button type="button" data-c="2" data-k="txt">WHO</button></th></tr></thead><tbody><tr data-g=""><th scope="row">18.5 이상 23 미만</th><td>정상</td><td>과체중 아님</td></tr><tr data-g=""><th scope="row">23 이상 25 미만</th><td>비만전단계</td><td>과체중 아님</td></tr><tr data-g=""><th scope="row">25 이상 30 미만</th><td>1단계 비만</td><td>과체중</td></tr><tr data-g=""><th scope="row">30 이상 35 미만</th><td>2단계 비만</td><td>비만</td></tr><tr data-g=""><th scope="row">35 이상</th><td>3단계 비만</td><td>비만</td></tr></tbody></table></div></div><p class="bd">BMI 숫자는 어디서 계산해도 같아요. 달라지는 것은 숫자에 붙는 이름이에요. 예를 들어 BMI 26은 우리나라 기준으로 1단계 비만, WHO 기준으로 과체중이에요.</p><p class="bd">앱이나 계산기마다 쓰는 기준과 발표 해가 달라서 결과에 다른 이름이 나올 수 있어요. 화면 아래에 적힌 기준 이름을 함께 보면 헷갈리지 않아요.</p></section><section id="limit"><h2>BMI로 알 수 없는 것</h2><p class=lead>키와 몸무게만으로 낸 숫자라서 말해 주지 못하는 것도 있어요.</p><ol class="tips reveal"><li style="--i:0"><h3>근육과 지방의 비율</h3><p>BMI는 키와 몸무게만 쓰는 숫자예요. 몸무게가 근육에서 왔는지 지방에서 왔는지는 나누지 못해요.</p></li><li style="--i:1"><h3>배 둘레</h3><p>질병관리청은 허리둘레 남성 90cm 이상, 여성 85cm 이상을 복부비만으로 정의해요. BMI와 따로 재는 숫자예요.</p></li><li style="--i:2"><h3>어린이와 임신 중인 사람</h3><p>어린이와 청소년은 나이와 성별에 따른 다른 기준을 써요. 임신 중에는 이 표로 구간을 나누지 않아요.</p></li></ol><p class="bd">구간 이름은 진단이 아니에요. 결과가 마음에 걸리면 진료받는 곳에서 다른 검사와 함께 물어보는 것이 정확해요.</p><p class="bd">쉬는 동안 쓰는 에너지는 <a href="../bmr-calculator/">기초대사량 계산기</a>에서, 하루 단백질 기준은 <a href="../protein-calculator/">하루 단백질 섭취량 계산기</a>에서 볼 수 있어요.</p></section><section id="app"><div class="app"><div><h2>오늘 먹는 한 끼는 사진으로</h2><p class="lead">Evn AI 앱은 비만도를 계산하지 않아요. 먹기 전에 음식을 찍으면 이 화면처럼 한 끼의 칼로리와 혈당 부하를 보여 줘요.</p><div class="cta"><a class="appstore" href="https://apps.apple.com/kr/app/apple-store/id6818814742?pt=127993018&amp;ct=web_ko_tool&amp;mt=8"><img src="../assets/appstore_ko.svg" alt="App Store에서 다운로드" width="163" height="54"></a><a class="googleplay" href="https://play.google.com/store/apps/details?id=com.evnai.app&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dweb_ko_tool%26utm_content%3Dbmi_calculator"><img src="../assets/googleplay_ko.png" alt="Google Play에서 받기" width="182" height="54"></a></div></div><div class="phone"><img src="../assets/screen_kr_kimchi_jjigae.webp" alt="Evn AI 앱에서 본 김치찌개 결과 화면" width="780" height="1688" loading="lazy"></div></div></section><section><h2>자주 묻는 질문</h2><div class="faq"><details open><summary>비만도는 어떻게 계산해요?</summary><p>몸무게(kg)를 키(m)로 두 번 나누면 돼요. 키 160cm, 몸무게 58kg이면 58 ÷ 1.6 ÷ 1.6 = 22.66이에요.</p></details><details open><summary>BMI 정상 범위는 얼마예요?</summary><p>대한비만학회 2022 진료지침은 18.5 이상 23 미만을 정상으로 적어요.</p></details><details open><summary>BMI 23이면 비만이에요?</summary><p>비만은 25 이상이에요. 23 이상 25 미만은 비만전단계라고 불러요.</p></details><details open><summary>여자와 남자의 BMI 기준이 달라요?</summary><p>성인은 같은 공식과 같은 구간을 써요. 다른 것은 허리둘레예요. 복부비만 기준이 남성 90cm 이상, 여성 85cm 이상이에요.</p></details><details open><summary>키 160cm에서 BMI 정상은 몇 kg이에요?</summary><p>계산하면 47.4kg 이상 58.9kg 미만이에요. 정해진 목표가 아니라 구간의 시작과 끝을 계산한 값이에요.</p></details><details open><summary>계산기마다 비만도 이름이 왜 달라요?</summary><p>BMI 숫자는 같고 붙이는 이름이 달라요. 우리나라는 25 이상, WHO는 30 이상을 비만이라고 불러요.</p></details></div></section><section class="srcs"><h2>출처와 확인한 날</h2><p>이 글의 숫자는 <time datetime="2026-12-29">2026. 12. 29</time>에 아래 공식 자료에서 확인했어요. 구간 이름은 진단이 아니에요.</p><p>계산기와 키별 표의 숫자는 몸무게(kg) ÷ 키(m) ÷ 키(m)로 계산한 값이에요. 구간은 반올림하기 전 값으로 나눠요.</p><ul class="sl"><li><a href="https://common.health.kr/shared/healthkr/pharmreview/비만(Obesity)치료의%20최신%20지견_대한비만학회%202022%20진료지침을%20중심으로_최종본(0).pdf" rel="nofollow noopener">약학정보원 '비만(Obesity)치료의 최신 지견, 대한비만학회 2022 진료지침을 중심으로'(2023-12) 표 1</a> <span>BMI 여섯 구간과 이름</span></li><li><a href="https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6694" rel="nofollow noopener">질병관리청 국가건강정보포털 '비만'(2026-07-29 업데이트)</a> <span>BMI 계산식, 비만 1~3단계, 허리둘레 기준</span></li><li><a href="https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight" rel="nofollow noopener">WHO 'Obesity and overweight'(2026-10-07)</a> <span>WHO의 과체중·비만 기준</span></li></ul><h3>찾지 못한 것</h3><ul class="nf"><li>대한비만학회 진료지침 원문: 학회 사이트에서 바로 열지 못해, 원문의 표를 옮긴 약학정보원 글로 확인했어요.</li></ul></section><section><h2>다른 가이드</h2><div class="rel"><a href="../food-calorie-calculator/"><b>음식 칼로리 계산기, 고른 음식의 칼로리와 단백질 합계를 바로</b><small>김밥, 라면, 국밥, 치킨, 커피까지 음식을 골라 담으면 칼로리·단백질·탄수화물·지방 합계와 하루 필요추정량 대비 비율이 바로 나오는 계산기</small></a><a href="../bmr-calculator/"><b>기초대사량 계산기, 키·몸무게·나이로 바로 계산하는 공식과 표</b><small>키·몸무게·나이·성별을 넣으면 바로 나오는 기초대사량, 계산 공식과 키·몸무게별 표</small></a><a href="../protein-calculator/"><b>하루 단백질 섭취량 계산기, 나이·몸무게로 보는 기준과 음식별 단백질</b><small>나이·성별·몸무게를 넣으면 나오는 하루 단백질 기준, 먹은 음식을 눌러 채워 보는 계산기, 음식별 단백질 표</small></a><a href="../subway-diet-combos/"><b>서브웨이 다이어트 조합 3가지와 빵·소스·메뉴 칼로리표</b><small>15cm 메뉴 칼로리와 단백질, 빵·소스·치즈 칼로리, 고르면 더해 주는 계산기</small></a><a href="../starbucks-diet-drinks/"><b>스타벅스 다이어트 음료, Tall 150kcal 이하 메뉴와 당류</b><small>Tall 150kcal 이하 메뉴, 라떼·프라푸치노 칼로리와 당류, 전체 메뉴 표</small></a><a href="../mega-coffee-diet-drinks/"><b>메가커피 다이어트 음료, 100kcal 이하 메뉴와 저당 꿀배 XO야쿠르트</b><small>100kcal 이하 메뉴, 저당·제로 메뉴의 칼로리와 당류, 전체 메뉴 표</small></a><a href="../../food/"><b>음식별 혈당 부하와 칼로리</b><small>귤, 고구마, 소금빵, 떡볶이까지 한 번 먹는 양으로</small></a><a href="../"><b>가이드 전체 보기</b><small>가게 메뉴, 제품 성분표, 종류별 모음</small></a></div><p class="by">정리 Evn AI 편집팀 · 처음 올린 날 2026-12-31 · 고친 날 2026-12-31</p></section></article></main>
+</div>
+<footer><div class="wrap src">
+<nav><a href="https://evnai.app/ko/">Evn AI 소개</a><a href="https://evnai.app/ko/guides/">가이드</a><a href="https://evnai.app/ko/guides/tools/">계산기</a><a href="https://evnai.app/ko/guides/shot/">주사와 식사</a><a href="https://evnai.app/ko/guides/protein/">단백질</a><a href="https://evnai.app/ko/guides/menu/">가게 메뉴</a><a href="https://evnai.app/ko/guides/shop/">장보기</a><a href="https://evnai.app/ko/food/">음식별 혈당 부하</a></nav>
+<p>틀린 숫자를 보셨다면 <a href="mailto:support@evnai.app">support@evnai.app</a>로 알려 주세요. 확인해서 고치고, 고친 날을 글에 적어요.</p>
+<p>이 글은 정보를 모아 정리한 것이고 의료 조언이 아니에요. 가게와 제품의 숫자는 각 회사가 공개한 값이고, 그 회사들이 이 글이나 Evn AI를 보증하지는 않아요. 상표는 각 회사의 것이에요.</p>
+<p>혈당 부하(GL)는 탄수화물의 종류와 양으로 계산한 추정치예요. 만드는 방법과 크기에 따라 달라질 수 있어요.</p>
+<p>주식회사 티비야(TIVIA Inc.) · 사업자등록번호 160-86-03545 · 통신판매업 신고 제2026-서울강남-00252호</p>
+</div></footer>
+<script src="../assets/guide.js" defer></script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "daee78f0c0a041358195225279c4dce7"}'></script>
+</body>
+</html>
