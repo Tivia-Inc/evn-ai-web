@@ -50,6 +50,9 @@ p { margin: 0; }
 .navlink { font-size: 15px; font-weight: 600; color: var(--ink); text-decoration: none; padding: 10px 4px; margin-block: -6px; white-space: nowrap; } /* 누르는 높이는 넉넉히, 머리 높이는 그대로 */
 .navlink:hover { text-decoration: underline; }
 @media (max-width: 340px) { .brand { font-size: 18px; gap: 8px; } .lang a { padding: 5px 9px; } .top-links { gap: 8px; } } /* 폭 320에서 상표와 가이드 링크가 붙지 않게 */
+/* 한국어 머리는 글 링크가 둘(계산기·가이드, 2026-12-28 A판)이라 390보다 좁은 폰(갤럭시 360 등)에서 상표·언어 단추가 두 줄로 꺾인다 → 간격만 줄인다 */
+@media (max-width: 389px) { .top:lang(ko) .brand { font-size: 18px; gap: 8px; } .top:lang(ko) .top-links { gap: 8px; } .top:lang(ko) .lang { gap: 4px; } .top:lang(ko) .lang a { padding: 5px 9px; white-space: nowrap; } }
+@media (max-width: 340px) { .top:lang(ko) .brand { font-size: 17px; gap: 6px; } .top:lang(ko) .brand img { width: 28px; height: 28px; } .top:lang(ko) .navlink { font-size: 14px; padding-inline: 2px; } .top:lang(ko) .top-links { gap: 6px; } .top:lang(ko) .lang a { font-size: 13px; padding: 5px 7px; } }
 
 /* 버튼 줄 */
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
@@ -171,6 +174,7 @@ footer p + p { margin-top: 6px; }
   .qr { display: flex; }
   .steps, .features { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .step { grid-template-columns: minmax(0, 1fr); }
+  .step:lang(ko) { align-content: start; } /* 2단계 설명만 세 줄이라(2026-12-28 A판) 폰 그림 높이가 어긋나지 않게 위로 맞춘다 */
   .step .shot { width: 62%; margin-inline: auto; }
   .reel.wide { display: block; }
   .reel.narrow { display: none; }
@@ -225,6 +229,7 @@ footer p + p { margin-top: 6px; }
 .who em .sep { font-style: normal; }
 @media (max-width: 1099px) { .who em { border-radius: 14px; } .who em span { display: block; } .who em .sep { display: none; } }
 @media (max-width: 420px) { .who figcaption > span { font-size: 13px; } .who em { font-size: 12px; } }
+@media (max-width: 380px) { .who figcaption { padding-inline: 10px; } .who em { font-size: 11px; padding-inline: 6px; } }
 
 /* 2026-10-25 첫 화면 신뢰 알약, 기능 태그, 스파이크 궁금증 줄 */
 .trust { display: inline-block; margin-top: 16px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 14px; font-weight: 600; color: var(--muted); }

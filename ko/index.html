@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Evn AI - 혈당 부하·칼로리 음식 스캔 앱</title>
-<meta name="description" content="음식 사진 한 장 찍으면 혈당 부하와 칼로리가 바로 나와요. 크루아상도 말차라떼도 끊지 않아도 돼요. 연간 플랜 3일 무료.">
+<title>Evn AI - 음식 사진으로 칼로리·단백질·혈당 부하 보기</title>
+<meta name="description" content="먹기 전에 음식 사진 한 장이면 칼로리와 혈당 부하가 바로 보여요. 단백질과 탄수화물이 몇 g인지도 함께 볼 수 있어요. 덜 먹는 날에도 채울 건 채우는 한 끼, Evn AI.">
 <link rel="canonical" href="https://evnai.app/ko/">
 <link rel="alternate" hreflang="en" href="https://evnai.app/">
 <link rel="alternate" hreflang="ko" href="https://evnai.app/ko/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://evnai.app/ko/">
-<meta property="og:title" content="Evn AI · 먹으면서 예뻐지는 가장 쉬운 습관">
-<meta property="og:description" content="사진 한 장이면 혈당 부하와 칼로리가 바로 나와요. 빵은 안 끊어도 돼요.">
+<meta property="og:title" content="Evn AI · 덜 먹는 날에도, 채울 건 채우는 한 끼">
+<meta property="og:description" content="먹기 전에 한 장 찍으면 칼로리와 혈당 부하가 보여요. 단백질이 몇 g인지도요.">
 <meta property="og:image" content="https://evnai.app/assets/hero_ko.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6818814742">
 <link rel="icon" href="/assets/icon.png">
 <link rel="apple-touch-icon" href="/assets/icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="/assets/site.css?v=20261224a">
+<link rel="stylesheet" href="/assets/site.css?v=20261228a">
 <!-- 구조화 데이터(SEO·AEO, 2026-10-19 PO). 앱 이름은 스토어 이름과 같게(listing 1절). 자주 묻는 질문(FAQPage)은 tool/build_legal_site.py가 아래 <details>에서 만들어 게시본에만 넣는다 -->
 <script type="application/ld+json">
 {
@@ -49,7 +49,9 @@
    "sameAs": [
    "https://www.instagram.com/evnai.app/",
    "https://www.tiktok.com/@evnai.app",
-   "https://www.youtube.com/@evnaiapp"
+   "https://www.youtube.com/@evnaiapp",
+   "https://apps.apple.com/us/developer/tivia-inc/id1833802963",
+   "https://play.google.com/store/apps/developer?id=TIVIA"
    ]
   },
   {
@@ -82,6 +84,10 @@
     "https://apps.apple.com/app/id6818814742",
     "https://play.google.com/store/apps/details?id=com.evnai.app"
    ],
+   "sameAs": [
+    "https://apps.apple.com/app/id6818814742",
+    "https://play.google.com/store/apps/details?id=com.evnai.app"
+   ],
    "image": "https://evnai.app/assets/icon.png",
    "inLanguage": "ko",
    "publisher": {
@@ -102,6 +108,22 @@
  "@context": "https://schema.org",
  "@type": "FAQPage",
  "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "단백질도 보여 주나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네. 결과 화면의 영양 정보에서 한 끼의 단백질과 탄수화물, 지방이 몇 g인지 볼 수 있어요."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "가입해야 쓸 수 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "아니요. 회원 가입 없이 바로 쓸 수 있어요."
+   }
+  },
   {
    "@type": "Question",
    "name": "다이어트 앱인가요?",
@@ -182,6 +204,7 @@
 <header class="wrap top">
   <a class="brand" href="/ko/"><img src="/assets/icon.png" alt="">Evn AI</a>
   <div class="top-links">
+    <a class="navlink" href="/ko/guides/tools/">계산기</a>
     <a class="navlink" href="/ko/guides/">가이드</a>
     <nav class="lang" aria-label="언어"><a href="/" hreflang="en">EN</a><a href="/ko/" aria-current="page" hreflang="ko">한국어</a></nav>
   </div>
@@ -197,9 +220,9 @@
   <!-- 1 첫 화면 -->
   <section class="wrap hero" id="top">
     <div>
-      <span class="eyebrow">혈당 걱정 덜어 주는 음식 사진 앱</span>
-      <h1>먹으면서 예뻐지는 가장 쉬운 습관</h1>
-      <p class="lead">칼로리만으론 다 알 수 없잖아요. 사진 한 장으로 식사의 부담을 확인하고, 좋아하는 음식은 그대로 살짝 더 가볍게 즐기는 방법을 찾아보세요.</p>
+      <span class="eyebrow">찍으면 숫자가 보이는 음식 사진 앱</span>
+      <h1>덜 먹는 날에도, 채울 건 채우는 한 끼</h1>
+      <p class="lead">먹기 전에 한 장 찍으면 칼로리와 혈당 부하가 바로 보여요. 단백질과 탄수화물이 몇 g인지도 함께 볼 수 있어요.</p>
       <div class="cta">
         <a class="appstore" href="https://apps.apple.com/kr/app/apple-store/id6818814742?pt=127993018&amp;ct=web_ko&amp;mt=8"><img src="/assets/appstore_ko.svg" alt="App Store에서 다운로드"></a>
         <a class="googleplay" href="https://play.google.com/store/apps/details?id=com.evnai.app&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dweb_ko"><img src="/assets/googleplay_ko.png" alt="Google Play에서 다운로드"></a>
@@ -219,6 +242,31 @@
   <!-- 2 사실 띠 -->
   <div class="wrap"><p class="facts"><span>음식 <b>1,200가지 이상</b></span><span>영양 정보는 <b>식약처</b>·<b>미국 농무부(USDA)</b> 자료</span><span>혈당지수는 <b>검증된 공개 연구</b>에서</span></p></div>
 
+  <!-- 2-0a 숫자로 보는 한 끼(A판, 2026-12-28 docs/marketing/kr_seo/2026-12-28_landing_a_copy.md 1절 6번): 앱 음식 DB 1인분 값. 음식 값이 바뀌면 같이 고친다 -->
+  <section class="wrap center">
+    <span class="kicker">숫자로 보는 한 끼</span>
+    <h2>같은 한 끼, 단백질은 이만큼 달라요</h2>
+    <p class="lead">자주 먹는 음식의 1인분 단백질이에요. 칼로리만 볼 때는 안 보이던 차이예요.</p>
+    <div class="features">
+      <a class="feature" href="/ko/guides/korean-meal-protein/" style="text-decoration:none;color:inherit;text-align:left"><p style="font-size:44px;font-weight:800;line-height:1.1;margin:0">14<small style="font-size:18px;color:var(--muted);margin-left:2px">g</small></p><h3 style="margin-top:8px">김밥 1줄 · 390kcal</h3></a>
+      <a class="feature" href="/ko/guides/korean-meal-protein/" style="text-decoration:none;color:inherit;text-align:left"><p style="font-size:44px;font-weight:800;line-height:1.1;margin:0">15<small style="font-size:18px;color:var(--muted);margin-left:2px">g</small></p><h3 style="margin-top:8px">순두부찌개 1인분 · 180kcal</h3></a>
+      <a class="feature" href="/ko/guides/korean-meal-protein/" style="text-decoration:none;color:inherit;text-align:left"><p style="font-size:44px;font-weight:800;line-height:1.1;margin:0">37<small style="font-size:18px;color:var(--muted);margin-left:2px">g</small></p><h3 style="margin-top:8px">연어구이 한 토막 · 350kcal</h3></a>
+    </div>
+    <p class="pair-note">Evn AI 음식 DB의 일반적인 1인분 값이에요. <a href="/ko/guides/korean-meal-protein/" style="white-space:nowrap">한국 음식 단백질 표 보기</a></p>
+  </section>
+
+  <!-- 2-0b 계산기 입구(A판 7번) -->
+  <section class="wrap center">
+    <span class="kicker">앱을 받기 전에</span>
+    <h2>계산부터 해 보세요</h2>
+    <div class="features">
+      <a class="feature" href="/ko/guides/food-calorie-calculator/" style="text-decoration:none;color:inherit;text-align:left"><h3>음식 칼로리 계산기</h3><p>김밥에 라면이면 몇 kcal일까. 음식을 골라 담으면 칼로리와 단백질 합계가 바로 나와요.</p></a>
+      <a class="feature" href="/ko/guides/protein-calculator/" style="text-decoration:none;color:inherit;text-align:left"><h3>하루 단백질 섭취량 계산기</h3><p>나이와 성별에 맞는 하루 단백질 권장섭취량과, 먹은 음식이 그중 몇 %인지 볼 수 있어요.</p></a>
+      <a class="feature" href="/ko/guides/bmr-calculator/" style="text-decoration:none;color:inherit;text-align:left"><h3>기초대사량 계산기</h3><p>키와 나이 같은 숫자를 넣으면 기초대사량이 공식과 함께 바로 나와요.</p></a>
+    </div>
+    <p class="pair-note"><a href="/ko/guides/tools/">계산기 전체 보기</a></p>
+  </section>
+
   <!-- 2-0 브랜드 영상(2026-11-29 PO, landing_page.md 8절): 자동 재생 없음, 누르면 소리와 함께 재생. 위 제목은 두지 않는다(PO 11/30: 대표 그림의 제목 장면이 대신 말한다), 아래 작은 글씨 한 줄만. 큰 파일이라 preload="none". 첫째 source는 1080p AV1, 못 트는 브라우저는 720p H.264. 유튜브 https://youtu.be/bVpUnypA6s0 -->
   <section class="wrap center">
     <div class="film"><video controls playsinline preload="none" width="1920" height="1080" poster="/assets/film_poster.jpg" aria-label="Evn AI 브랜드 영상, 45초, 소리 있음"><source src="/assets/film_1080_av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'><source src="/assets/film_720.mp4" type="video/mp4"></video></div>
@@ -227,16 +275,16 @@
 
   <!-- 2-1 캐릭터(PO 10/18 "리뷰처럼 보이되 리뷰가 아니게"): AI 가상 인물은 후기·추천·자격을 말하지 않는다(CAST.md 2절, FTC 16 CFR 465, 한국 추천·보증 심사지침의 가상인물 표시). 별점·따옴표·핸들·날짜 없음, 라벨은 본문 크기, 혈당 부하는 앱 계산값 -->
   <section class="wrap cast">
-    <span class="kicker">Evn 친구들의 하루</span>
+    <span class="kicker">이런 날, 이 한 끼</span>
     <h2>먹는 건 편하게, 하루는 더 예쁘게</h2>
-    <p class="cast-label">실제 앱에서 나온 수치예요</p>
+    <p class="cast-label">숫자는 앱에서 계산한 값이에요</p>
     <div class="cards">
-      <figure class="who"><img src="/assets/cast_kr_breakfast.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>서연 <small class="nim">님</small></b><span>“빵만 먹은 날은 꼭 점심 전에 또 단 게 당기더라고요. 그래서 아침부터 신경 써요.”</span><em><span><i class="dot" style="background:var(--low)"></i>아보카도 토스트·라떼<i class="sep"> ·</i></span> <span>GL 19 · 식사 기준 낮음</span></em></figcaption></figure>
-      <figure class="who"><img src="/assets/cast_kr_mirror.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>지민 <small class="nim">님</small></b><span>“출근 전에 거울 볼 때 트러블 없이 맑은 피부였으면 좋겠어요. 그래서 먹는 것부터 챙기는 중이에요.”</span><em><span><i class="dot" style="background:var(--mid)"></i>녹차라떼<i class="sep"> ·</i></span> <span>GL 19 · 음료 기준 보통</span></em></figcaption></figure>
-      <figure class="who"><img src="/assets/cast_kr_office.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>하은 <small class="nim">님</small></b><span>“점심 먹고 나면 혈당 스파이크 때문인지 식곤증이 쏟아져요. 오후 3시에도 눈 반짝이고 싶어요.”</span><em><span><i class="dot" style="background:var(--low)"></i>그릭요거트·블루베리<i class="sep"> ·</i></span> <span>GL 4 · 간식 기준 낮음</span></em></figcaption></figure>
-      <figure class="who"><img src="/assets/cast_kr_pilates.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>수아 <small class="nim">님</small></b><span>“요즘 뱃살이랑 내장지방이 제일 신경 쓰여요. 운동은 꾸준히 하고, 간식도 숫자 보고 골라 먹어요.”</span><em><span><i class="dot" style="background:var(--high)"></i>요거트볼<i class="sep"> ·</i></span> <span>GL 20 · 간식 기준 높음</span></em></figcaption></figure>
-      <figure class="who"><img src="/assets/cast_kr_cafe.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>유나 <small class="nim">님과</small> 수정 <small class="nim">님</small></b><span>“당 떨어지면 괜히 서로한테 예민해지더라고요 😅 그래서 디저트도 숫자 보고 같이 골라 먹어요.”</span><em><span><i class="dot" style="background:var(--high)"></i>카스텔라·아이스크림<i class="sep"> ·</i></span> <span>GL 22 · 간식 기준 높음</span></em></figcaption></figure>
-      <figure class="who"><img src="/assets/cast_kr_kitchen.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>민서 <small class="nim">님</small></b><span>“저녁을 안 먹으면 배고파서 못 버티고, 먹으면 자다가 깨더라고요. 그래서 저녁은 숫자 보고 잘 골라 먹어요.”</span><em><span><i class="dot" style="background:var(--low)"></i>야끼소바<i class="sep"> ·</i></span> <span>GL 24 · 식사 기준 낮음</span></em></figcaption></figure>
+      <figure class="who"><img src="/assets/cast_kr_breakfast.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>출근 전 아침</b><span>아보카도 토스트에 라떼 한 잔</span><em><span><i class="dot" style="background:var(--low)"></i>아보카도 토스트·라떼<i class="sep"> ·</i></span> <span>GL 19 · 식사 기준 낮음</span></em></figcaption></figure>
+      <figure class="who"><img src="/assets/cast_kr_mirror.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>나가기 직전</b><span>입술 바르는 사이, 녹차라떼 한 잔</span><em><span><i class="dot" style="background:var(--mid)"></i>녹차라떼<i class="sep"> ·</i></span> <span>GL 19 · 음료 기준 보통</span></em></figcaption></figure>
+      <figure class="who"><img src="/assets/cast_kr_office.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>오후 세 시</b><span>노트북 옆에 그릭요거트와 블루베리</span><em><span><i class="dot" style="background:var(--low)"></i>그릭요거트·블루베리<i class="sep"> ·</i></span> <span>GL 4 · 간식 기준 낮음</span></em></figcaption></figure>
+      <figure class="who"><img src="/assets/cast_kr_pilates.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>운동 끝나고</b><span>그래놀라 올린 요거트볼 한 그릇</span><em><span><i class="dot" style="background:var(--high)"></i>요거트볼<i class="sep"> ·</i></span> <span>GL 20 · 간식 기준 높음</span></em></figcaption></figure>
+      <figure class="who"><img src="/assets/cast_kr_cafe.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>둘이 앉은 카페</b><span>카스텔라에 아이스크림, 접시는 하나</span><em><span><i class="dot" style="background:var(--high)"></i>카스텔라·아이스크림<i class="sep"> ·</i></span> <span>GL 22 · 간식 기준 높음</span></em></figcaption></figure>
+      <figure class="who"><img src="/assets/cast_kr_kitchen.webp" width="720" height="900" alt="" loading="lazy"><figcaption><b>집에서 먹는 저녁</b><span>팬에서 바로 덜어 먹는 야끼소바</span><em><span><i class="dot" style="background:var(--low)"></i>야끼소바<i class="sep"> ·</i></span> <span>GL 24 · 식사 기준 낮음</span></em></figcaption></figure>
     </div>
     <p class="pair-note" style="text-align:left">간식·음료는 낮음 0–10 · 보통 11–19 · 높음 20 이상, 식사는 낮음 0–37 · 보통 38–60 · 높음 61 이상이에요. 한국 음식 목록 기준이고, 앱과 같아요.</p>
   </section>
@@ -259,7 +307,7 @@
     <h2>먹던 대로 찍기만 하면 돼요</h2>
     <div class="steps">
       <div class="step"><div class="shot"><img src="/assets/step_camera_ko.webp" width="390" height="845" alt="아보카도 토스트를 비춘 카메라 화면"></div><div><span class="n">1</span><h3>먹기 전에 찍기</h3><p>브런치든 회사 점심이든 디저트든, 먹기 전에 한 장이면 돼요.</p></div></div>
-      <div class="step"><div class="shot"><img src="/assets/step_analyzing_ko.webp" width="390" height="845" alt="접시 위 음식을 찾는 화면"></div><div><span class="n">2</span><h3>혈당 부하·칼로리 보기</h3><p>한 접시의 혈당 부하와 칼로리가 나오고, 어떤 음식이 가장 큰 몫인지도 보여요.</p></div></div>
+      <div class="step"><div class="shot"><img src="/assets/step_analyzing_ko.webp" width="390" height="845" alt="접시 위 음식을 찾는 화면"></div><div><span class="n">2</span><h3>칼로리·혈당 부하&#8288;·<wbr>단백질 보기</h3><p>한 접시의 칼로리와 혈당 부하가 나오고, 영양 정보에서 단백질과 탄수화물이 몇 g인지도 볼 수 있어요.</p></div></div>
       <div class="step"><div class="shot"><img src="/assets/step_result_ko.webp" width="390" height="845" alt="혈당 부하와 음식별 몫이 나온 결과 화면"></div><div><span class="n">3</span><h3>맛있게 관리하기</h3><p>먹고 싶은 건 편하게 드세요. 예뻐지는 계산은 Evn이 할게요.</p></div></div>
     </div>
   </section>
@@ -287,7 +335,7 @@
 
   <!-- 7-0b 과학(2026-10-25 마케팅·개발 합의 문안: 효과 단정 없이 지향점·교육 문장만) -->
   <section class="wrap">
-    <h2>칼로리 말고 혈당 부하도 함께 보는 이유</h2>
+    <h2>칼로리 말고 혈당&nbsp;부하도 함께 보는 이유</h2>
     <div class="features">
       <div class="feature"><h3>칼로리는 같아도, 몸이 느끼는 부담은 달라요</h3><p>백설기와 삶은 달걀은 칼로리가 비슷해도, 식사가 주는 혈당 부하는 완전히 달라요.</p></div>
       <div class="feature"><h3>당화 반응이란?</h3><p>장기적으로 체내 당류가 콜라겐과 결합하는 현상을 '당화'라고 불러요. 식단과 피부의 관계는 연구 중이지만, 균형 잡힌 식사 습관은 이너뷰티의 좋은 첫걸음이에요.</p></div>
@@ -347,11 +395,25 @@
     </div>
   </section>
 
+  <!-- 9 가이드 입구(A판 9번) -->
+  <section class="wrap">
+    <span class="kicker">가이드</span>
+    <h2>주문하기 전에, 숫자부터</h2>
+    <div class="features">
+      <a class="feature" href="/ko/guides/korean-meal-protein/" style="text-decoration:none;color:inherit"><h3>단백질 많은 음식 표</h3><p>국밥, 백반, 김밥, 편의점 한 끼의 단백질을 한 표로 견줬어요.</p></a>
+      <a class="feature" href="/ko/guides/convenience-protein/" style="text-decoration:none;color:inherit"><h3>편의점 단백질 조합</h3><p>삼각김밥 1개 4g에 단백질 음료 1병을 더하면 21g. 더했을 때의 숫자를 정리했어요.</p></a>
+      <a class="feature" href="/ko/guides/subway-calorie-table/" style="text-decoration:none;color:inherit"><h3>서브웨이 칼로리 표</h3><p>빵과 소스를 바꾸면 달라지는 숫자를 메뉴별로 볼 수 있어요.</p></a>
+    </div>
+    <p class="pair-note"><a href="/ko/guides/">가이드 전체 보기</a> · <a href="/ko/food/">음식별 숫자 보기</a></p>
+  </section>
+
   <!-- 10 자주 묻는 질문 -->
   <section class="wrap">
     <span class="kicker">받기 전에</span>
     <h2>이런 걸 많이 물어보세요</h2>
     <div class="faq">
+      <details><summary>단백질도 보여 주나요?</summary><p>네. 결과 화면의 영양 정보에서 한 끼의 단백질과 탄수화물, 지방이 몇 g인지 볼 수 있어요.</p></details>
+      <details><summary>가입해야 쓸 수 있나요?</summary><p>아니요. 회원 가입 없이 바로 쓸 수 있어요.</p></details>
       <details><summary>다이어트 앱인가요?</summary><p>아니에요. 굶거나 참을 필요 없어요. 좋아하는 걸 먹으면서 한 끼씩 더 가볍게 고르면 돼요. 하루 목표는 원할 때만 정하면 돼요.</p></details>
       <details><summary>얼마나 정확한가요?</summary><p>AI가 사진에서 음식을 찾고, 숫자는 식약처·USDA 자료로 계산해요. 혹시 다르게 찾은 음식이 있으면 눌러서 바로 고치거나 더하면 숫자도 함께 바뀌어요.</p></details>
       <details><summary>결제했는데 결제 화면이 계속 떠요</summary><p>번거로우셨죠. 결제 화면에서 '구매 복원'을 누르면 돼요. 결제한 Apple ID나 Google 계정으로 로그인돼 있는지도 확인해 주세요.</p></details>
@@ -385,6 +447,7 @@
 <footer class="wrap">
   <nav>
     <a href="/ko/food/">음식별 혈당 부하</a>
+    <a href="/ko/guides/tools/">계산기</a>
     <a href="/ko/guides/">가이드</a>
     <a href="/privacy">개인정보 처리방침</a>
     <a href="/terms">이용약관</a>
